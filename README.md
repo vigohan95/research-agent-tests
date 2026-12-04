@@ -92,6 +92,25 @@ the agent runs themselves, which were started by hand and are not containerised.
   clones on buggy commits, `mkprompts3.py` writes the prompts, `grade3.py` grades, `report3.py`
   prints the tables.
 
+### Rerun from a clean machine
+
+`python rerun/rerun.py` needs git, uv, Python 3.9+ and network access, nothing else. It clones
+mne-python, statsmodels and pint at the two commits each case uses, builds pinned Python 3.12
+environments (`rerun/requirements-*.txt`), regrades the agents' saved tests and diffs for five
+round 3 cases (14 runs) exactly as `grade3.py` did, and compares every verdict with
+`pilot/results3.jsonl`. Exit status 0 means all 14 matched. It checks that regrading reproduces
+the recorded mechanical verdicts; the full-round rate, how repeatable the agent is, and the
+hand-read labels need separate checking.
+
+The five are not a random sample. They were picked to cover each kind of outcome in
+`RESULTS3.md`: a wrong fix in all three conditions (mne-14439), one condition wrong and two right
+(statsmodels-10660), a defensible answer the reference test rules out (statsmodels-10671), and
+fixes narrower than the maintainers' (statsmodels-10744, pint-2464). So they are enriched for the
+main result: the agent's test passed on a fix the maintainers' tests reject in 10 of these 14 runs,
+against 12 of all 55. To check 12 of 55 itself, use the round 3 scripts above on all 19 cases.
+
+Tested so far: Windows 11 (14 of 14 matched, about 30 minutes with downloads).
+
 ### Limits
 
 One run per case and condition, one agent (Claude Opus 5.5), 19 chosen cases from 9
