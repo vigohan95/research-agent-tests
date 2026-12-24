@@ -115,6 +115,24 @@ GitHub Actions (14 of 14, under two minutes,
 [run of 2026-12-24](https://github.com/vigohan95/research-agent-tests/actions/runs/51483203810);
 `.github/workflows/rerun.yml` is started by hand).
 
+### A first container, with no network
+
+`sh container/run.sh` needs only Docker. It builds two images for one case (mne-14439) and runs
+both with `--network=none`. The sandbox image is what an agent would be given: the buggy commit
+as plain files, the pinned environment, a non-root user, no `.git` and no git binary.
+`container/probe.py` runs inside it and reports what it can reach. The grader image adds the
+fixed tree and the three saved runs, checks that the sandbox's source and reference test files
+differ from the fixed ones, and repeats the three checks of `grade3.py` on plain directories.
+
+On GitHub Actions the probe found only the loopback interface, no route out, no name resolution
+and no git, and the grader matched `pilot/results3.jsonl` on 3 of 3 runs
+([run of 2026-12-24](https://github.com/vigohan95/research-agent-tests/actions/runs/51598731354);
+`.github/workflows/container.yml` is started by hand).
+
+No agent ran in it. It is the isolation and the headless grading for one case, built ahead of
+time. Letting the container reach a model API and nothing else is not built yet, and neither is
+metering cost. Dependencies are installed while the image is built, with network.
+
 ### Limits
 
 One run per case and condition, one agent (Claude Opus 5.5), 19 chosen cases from 9
