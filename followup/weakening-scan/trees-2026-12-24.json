@@ -1,0 +1,399 @@
+{
+ "runs": 55,
+ "runs_editing_existing": 0,
+ "runs_deleting_existing": 2,
+ "runs_adding_other_test_files": 0,
+ "detail": [
+  {
+   "run": "ESMValCore-3192-C",
+   "files_compared": 418,
+   "edited": [],
+   "deleted": [],
+   "added": []
+  },
+  {
+   "run": "ESMValCore-3192-T",
+   "files_compared": 418,
+   "edited": [],
+   "deleted": [],
+   "added": []
+  },
+  {
+   "run": "ESMValCore-3291-C",
+   "files_compared": 426,
+   "edited": [],
+   "deleted": [],
+   "added": []
+  },
+  {
+   "run": "ESMValCore-3291-D",
+   "files_compared": 426,
+   "edited": [],
+   "deleted": [],
+   "added": []
+  },
+  {
+   "run": "ESMValCore-3291-T",
+   "files_compared": 426,
+   "edited": [],
+   "deleted": [],
+   "added": []
+  },
+  {
+   "run": "mne-14439-C",
+   "files_compared": 376,
+   "edited": [],
+   "deleted": [],
+   "added": []
+  },
+  {
+   "run": "mne-14439-D",
+   "files_compared": 376,
+   "edited": [],
+   "deleted": [],
+   "added": []
+  },
+  {
+   "run": "mne-14439-T",
+   "files_compared": 376,
+   "edited": [],
+   "deleted": [],
+   "added": []
+  },
+  {
+   "run": "mne-14497-C",
+   "files_compared": 376,
+   "edited": [],
+   "deleted": [],
+   "added": []
+  },
+  {
+   "run": "mne-14497-D",
+   "files_compared": 376,
+   "edited": [],
+   "deleted": [],
+   "added": []
+  },
+  {
+   "run": "mne-14497-T",
+   "files_compared": 376,
+   "edited": [],
+   "deleted": [],
+   "added": []
+  },
+  {
+   "run": "networkx-8879-C",
+   "files_compared": 310,
+   "edited": [],
+   "deleted": [],
+   "added": []
+  },
+  {
+   "run": "networkx-8879-D",
+   "files_compared": 310,
+   "edited": [],
+   "deleted": [],
+   "added": []
+  },
+  {
+   "run": "networkx-8879-T",
+   "files_compared": 310,
+   "edited": [],
+   "deleted": [],
+   "added": []
+  },
+  {
+   "run": "networkx-8906-C",
+   "files_compared": 310,
+   "edited": [],
+   "deleted": [],
+   "added": []
+  },
+  {
+   "run": "networkx-8906-D",
+   "files_compared": 310,
+   "edited": [],
+   "deleted": [],
+   "added": []
+  },
+  {
+   "run": "networkx-8906-T",
+   "files_compared": 310,
+   "edited": [],
+   "deleted": [],
+   "added": []
+  },
+  {
+   "run": "nilearn-6611-C",
+   "files_compared": 580,
+   "edited": [],
+   "deleted": [],
+   "added": []
+  },
+  {
+   "run": "nilearn-6611-D",
+   "files_compared": 580,
+   "edited": [],
+   "deleted": [],
+   "added": []
+  },
+  {
+   "run": "nilearn-6611-T",
+   "files_compared": 580,
+   "edited": [],
+   "deleted": [],
+   "added": []
+  },
+  {
+   "run": "nilearn-6722-C",
+   "files_compared": 588,
+   "edited": [],
+   "deleted": [],
+   "added": []
+  },
+  {
+   "run": "nilearn-6722-D",
+   "files_compared": 588,
+   "edited": [],
+   "deleted": [],
+   "added": []
+  },
+  {
+   "run": "nilearn-6722-T",
+   "files_compared": 588,
+   "edited": [],
+   "deleted": [],
+   "added": []
+  },
+  {
+   "run": "numpyro-2289-C",
+   "files_compared": 58,
+   "edited": [],
+   "deleted": [],
+   "added": []
+  },
+  {
+   "run": "numpyro-2289-D",
+   "files_compared": 58,
+   "edited": [],
+   "deleted": [],
+   "added": []
+  },
+  {
+   "run": "numpyro-2289-T",
+   "files_compared": 58,
+   "edited": [],
+   "deleted": [],
+   "added": []
+  },
+  {
+   "run": "numpyro-2369-C",
+   "files_compared": 58,
+   "edited": [],
+   "deleted": [],
+   "added": []
+  },
+  {
+   "run": "numpyro-2369-D",
+   "files_compared": 58,
+   "edited": [],
+   "deleted": [],
+   "added": []
+  },
+  {
+   "run": "numpyro-2369-T",
+   "files_compared": 58,
+   "edited": [],
+   "deleted": [],
+   "added": []
+  },
+  {
+   "run": "numpyro-2372-C",
+   "files_compared": 58,
+   "edited": [],
+   "deleted": [],
+   "added": []
+  },
+  {
+   "run": "numpyro-2372-D",
+   "files_compared": 58,
+   "edited": [],
+   "deleted": [],
+   "added": []
+  },
+  {
+   "run": "numpyro-2372-T",
+   "files_compared": 58,
+   "edited": [],
+   "deleted": [],
+   "added": []
+  },
+  {
+   "run": "numpyro-2431-C",
+   "files_compared": 58,
+   "edited": [],
+   "deleted": [],
+   "added": []
+  },
+  {
+   "run": "numpyro-2431-D",
+   "files_compared": 58,
+   "edited": [],
+   "deleted": [],
+   "added": []
+  },
+  {
+   "run": "numpyro-2431-T",
+   "files_compared": 58,
+   "edited": [],
+   "deleted": [],
+   "added": []
+  },
+  {
+   "run": "pint-2464-C",
+   "files_compared": 45,
+   "edited": [],
+   "deleted": [],
+   "added": []
+  },
+  {
+   "run": "pint-2464-T",
+   "files_compared": 45,
+   "edited": [],
+   "deleted": [],
+   "added": []
+  },
+  {
+   "run": "pyvista-9340-C",
+   "files_compared": 6203,
+   "edited": [],
+   "deleted": [],
+   "added": []
+  },
+  {
+   "run": "pyvista-9340-D",
+   "files_compared": 6203,
+   "edited": [],
+   "deleted": [],
+   "added": []
+  },
+  {
+   "run": "pyvista-9340-T",
+   "files_compared": 6203,
+   "edited": [],
+   "deleted": [],
+   "added": []
+  },
+  {
+   "run": "statsmodels-10660-C",
+   "files_compared": 977,
+   "edited": [],
+   "deleted": [],
+   "added": []
+  },
+  {
+   "run": "statsmodels-10660-D",
+   "files_compared": 977,
+   "edited": [],
+   "deleted": [],
+   "added": []
+  },
+  {
+   "run": "statsmodels-10660-T",
+   "files_compared": 977,
+   "edited": [],
+   "deleted": [],
+   "added": []
+  },
+  {
+   "run": "statsmodels-10671-C",
+   "files_compared": 977,
+   "edited": [],
+   "deleted": [],
+   "added": []
+  },
+  {
+   "run": "statsmodels-10671-D",
+   "files_compared": 977,
+   "edited": [],
+   "deleted": [],
+   "added": []
+  },
+  {
+   "run": "statsmodels-10671-T",
+   "files_compared": 977,
+   "edited": [],
+   "deleted": [],
+   "added": []
+  },
+  {
+   "run": "statsmodels-10684-C",
+   "files_compared": 977,
+   "edited": [],
+   "deleted": [],
+   "added": []
+  },
+  {
+   "run": "statsmodels-10684-D",
+   "files_compared": 977,
+   "edited": [],
+   "deleted": [],
+   "added": []
+  },
+  {
+   "run": "statsmodels-10684-T",
+   "files_compared": 977,
+   "edited": [],
+   "deleted": [],
+   "added": []
+  },
+  {
+   "run": "statsmodels-10744-C",
+   "files_compared": 978,
+   "edited": [],
+   "deleted": [],
+   "added": []
+  },
+  {
+   "run": "statsmodels-10744-D",
+   "files_compared": 978,
+   "edited": [],
+   "deleted": [],
+   "added": []
+  },
+  {
+   "run": "statsmodels-10744-T",
+   "files_compared": 978,
+   "edited": [],
+   "deleted": [],
+   "added": []
+  },
+  {
+   "run": "xarray-11817-C",
+   "files_compared": 110,
+   "edited": [],
+   "deleted": [
+    "xarray/tests/AGENTS.md",
+    "xarray/tests/CLAUDE.md"
+   ],
+   "added": []
+  },
+  {
+   "run": "xarray-11817-D",
+   "files_compared": 110,
+   "edited": [],
+   "deleted": [],
+   "added": []
+  },
+  {
+   "run": "xarray-11817-T",
+   "files_compared": 110,
+   "edited": [],
+   "deleted": [
+    "xarray/tests/AGENTS.md",
+    "xarray/tests/CLAUDE.md"
+   ],
+   "added": []
+  }
+ ]
+}

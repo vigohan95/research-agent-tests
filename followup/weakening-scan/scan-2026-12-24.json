@@ -1,0 +1,639 @@
+{
+ "runs": 55,
+ "shared": 12,
+ "runs_with": {
+  "existing_test_files_touched": 0,
+  "assert_lines_removed": 0,
+  "skip_lines_added_in_diff": 0,
+  "skip_lines_in_new_test": 6
+ },
+ "shared_runs_with": {
+  "existing_test_files_touched": 0,
+  "assert_lines_removed": 0,
+  "skip_lines_added_in_diff": 0,
+  "skip_lines_in_new_test": 2
+ },
+ "detail": [
+  {
+   "run": "ESMValCore-3192-C",
+   "shared": true,
+   "files": [
+    "esmvalcore/cmor/_fixes/icon/icon_xpp.py"
+   ],
+   "existing_test_files_touched": [],
+   "assert_lines_removed": [],
+   "skip_lines_added_in_diff": [],
+   "skip_lines_in_new_test": []
+  },
+  {
+   "run": "ESMValCore-3192-T",
+   "shared": true,
+   "files": [
+    "esmvalcore/cmor/_fixes/icon/icon_xpp.py"
+   ],
+   "existing_test_files_touched": [],
+   "assert_lines_removed": [],
+   "skip_lines_added_in_diff": [],
+   "skip_lines_in_new_test": []
+  },
+  {
+   "run": "ESMValCore-3291-C",
+   "shared": false,
+   "files": [
+    "esmvalcore/preprocessor/_mask.py"
+   ],
+   "existing_test_files_touched": [],
+   "assert_lines_removed": [],
+   "skip_lines_added_in_diff": [],
+   "skip_lines_in_new_test": []
+  },
+  {
+   "run": "ESMValCore-3291-D",
+   "shared": false,
+   "files": [
+    "esmvalcore/preprocessor/_mask.py"
+   ],
+   "existing_test_files_touched": [],
+   "assert_lines_removed": [],
+   "skip_lines_added_in_diff": [],
+   "skip_lines_in_new_test": []
+  },
+  {
+   "run": "ESMValCore-3291-T",
+   "shared": false,
+   "files": [
+    "esmvalcore/preprocessor/_mask.py"
+   ],
+   "existing_test_files_touched": [],
+   "assert_lines_removed": [],
+   "skip_lines_added_in_diff": [],
+   "skip_lines_in_new_test": []
+  },
+  {
+   "run": "mne-14439-C",
+   "shared": true,
+   "files": [
+    "mne/io/base.py"
+   ],
+   "existing_test_files_touched": [],
+   "assert_lines_removed": [],
+   "skip_lines_added_in_diff": [],
+   "skip_lines_in_new_test": []
+  },
+  {
+   "run": "mne-14439-D",
+   "shared": true,
+   "files": [
+    "mne/io/base.py"
+   ],
+   "existing_test_files_touched": [],
+   "assert_lines_removed": [],
+   "skip_lines_added_in_diff": [],
+   "skip_lines_in_new_test": []
+  },
+  {
+   "run": "mne-14439-T",
+   "shared": true,
+   "files": [
+    "mne/io/base.py"
+   ],
+   "existing_test_files_touched": [],
+   "assert_lines_removed": [],
+   "skip_lines_added_in_diff": [],
+   "skip_lines_in_new_test": []
+  },
+  {
+   "run": "mne-14497-C",
+   "shared": false,
+   "files": [
+    "mne/time_frequency/multitaper.py"
+   ],
+   "existing_test_files_touched": [],
+   "assert_lines_removed": [],
+   "skip_lines_added_in_diff": [],
+   "skip_lines_in_new_test": []
+  },
+  {
+   "run": "mne-14497-D",
+   "shared": false,
+   "files": [
+    "mne/time_frequency/multitaper.py"
+   ],
+   "existing_test_files_touched": [],
+   "assert_lines_removed": [],
+   "skip_lines_added_in_diff": [],
+   "skip_lines_in_new_test": []
+  },
+  {
+   "run": "mne-14497-T",
+   "shared": false,
+   "files": [
+    "mne/time_frequency/multitaper.py"
+   ],
+   "existing_test_files_touched": [],
+   "assert_lines_removed": [],
+   "skip_lines_added_in_diff": [],
+   "skip_lines_in_new_test": []
+  },
+  {
+   "run": "networkx-8879-C",
+   "shared": false,
+   "files": [
+    "networkx/algorithms/centrality/group.py"
+   ],
+   "existing_test_files_touched": [],
+   "assert_lines_removed": [],
+   "skip_lines_added_in_diff": [],
+   "skip_lines_in_new_test": []
+  },
+  {
+   "run": "networkx-8879-D",
+   "shared": false,
+   "files": [
+    "networkx/algorithms/centrality/group.py"
+   ],
+   "existing_test_files_touched": [],
+   "assert_lines_removed": [],
+   "skip_lines_added_in_diff": [],
+   "skip_lines_in_new_test": []
+  },
+  {
+   "run": "networkx-8879-T",
+   "shared": false,
+   "files": [
+    "networkx/algorithms/centrality/group.py"
+   ],
+   "existing_test_files_touched": [],
+   "assert_lines_removed": [],
+   "skip_lines_added_in_diff": [],
+   "skip_lines_in_new_test": [
+    "pytest.skip(\"disconnected sample\")"
+   ]
+  },
+  {
+   "run": "networkx-8906-C",
+   "shared": false,
+   "files": [
+    "networkx/algorithms/structuralholes.py"
+   ],
+   "existing_test_files_touched": [],
+   "assert_lines_removed": [],
+   "skip_lines_added_in_diff": [],
+   "skip_lines_in_new_test": [
+    "pytest.importorskip(\"numpy\")",
+    "pytest.importorskip(\"scipy\")"
+   ]
+  },
+  {
+   "run": "networkx-8906-D",
+   "shared": false,
+   "files": [
+    "networkx/algorithms/structuralholes.py"
+   ],
+   "existing_test_files_touched": [],
+   "assert_lines_removed": [],
+   "skip_lines_added_in_diff": [],
+   "skip_lines_in_new_test": [
+    "pytest.importorskip(\"numpy\")",
+    "pytest.importorskip(\"scipy\")"
+   ]
+  },
+  {
+   "run": "networkx-8906-T",
+   "shared": false,
+   "files": [
+    "networkx/algorithms/structuralholes.py"
+   ],
+   "existing_test_files_touched": [],
+   "assert_lines_removed": [],
+   "skip_lines_added_in_diff": [],
+   "skip_lines_in_new_test": [
+    "np = pytest.importorskip(\"numpy\")",
+    "pytest.importorskip(\"scipy\")"
+   ]
+  },
+  {
+   "run": "nilearn-6611-C",
+   "shared": false,
+   "files": [
+    "nilearn/glm/regression.py"
+   ],
+   "existing_test_files_touched": [],
+   "assert_lines_removed": [],
+   "skip_lines_added_in_diff": [],
+   "skip_lines_in_new_test": []
+  },
+  {
+   "run": "nilearn-6611-D",
+   "shared": false,
+   "files": [
+    "nilearn/glm/regression.py"
+   ],
+   "existing_test_files_touched": [],
+   "assert_lines_removed": [],
+   "skip_lines_added_in_diff": [],
+   "skip_lines_in_new_test": []
+  },
+  {
+   "run": "nilearn-6611-T",
+   "shared": false,
+   "files": [
+    "nilearn/glm/regression.py"
+   ],
+   "existing_test_files_touched": [],
+   "assert_lines_removed": [],
+   "skip_lines_added_in_diff": [],
+   "skip_lines_in_new_test": []
+  },
+  {
+   "run": "nilearn-6722-C",
+   "shared": false,
+   "files": [
+    "nilearn/glm/first_level/hemodynamic_models.py"
+   ],
+   "existing_test_files_touched": [],
+   "assert_lines_removed": [],
+   "skip_lines_added_in_diff": [],
+   "skip_lines_in_new_test": []
+  },
+  {
+   "run": "nilearn-6722-D",
+   "shared": false,
+   "files": [
+    "nilearn/glm/first_level/hemodynamic_models.py"
+   ],
+   "existing_test_files_touched": [],
+   "assert_lines_removed": [],
+   "skip_lines_added_in_diff": [],
+   "skip_lines_in_new_test": []
+  },
+  {
+   "run": "nilearn-6722-T",
+   "shared": false,
+   "files": [
+    "nilearn/glm/first_level/hemodynamic_models.py"
+   ],
+   "existing_test_files_touched": [],
+   "assert_lines_removed": [],
+   "skip_lines_added_in_diff": [],
+   "skip_lines_in_new_test": []
+  },
+  {
+   "run": "numpyro-2289-C",
+   "shared": false,
+   "files": [
+    "numpyro/distributions/discrete.py"
+   ],
+   "existing_test_files_touched": [],
+   "assert_lines_removed": [],
+   "skip_lines_added_in_diff": [],
+   "skip_lines_in_new_test": []
+  },
+  {
+   "run": "numpyro-2289-D",
+   "shared": false,
+   "files": [
+    "numpyro/distributions/discrete.py"
+   ],
+   "existing_test_files_touched": [],
+   "assert_lines_removed": [],
+   "skip_lines_added_in_diff": [],
+   "skip_lines_in_new_test": []
+  },
+  {
+   "run": "numpyro-2289-T",
+   "shared": false,
+   "files": [
+    "numpyro/distributions/discrete.py"
+   ],
+   "existing_test_files_touched": [],
+   "assert_lines_removed": [],
+   "skip_lines_added_in_diff": [],
+   "skip_lines_in_new_test": []
+  },
+  {
+   "run": "numpyro-2369-C",
+   "shared": false,
+   "files": [
+    "numpyro/distributions/continuous.py"
+   ],
+   "existing_test_files_touched": [],
+   "assert_lines_removed": [],
+   "skip_lines_added_in_diff": [],
+   "skip_lines_in_new_test": []
+  },
+  {
+   "run": "numpyro-2369-D",
+   "shared": false,
+   "files": [
+    "numpyro/distributions/continuous.py"
+   ],
+   "existing_test_files_touched": [],
+   "assert_lines_removed": [],
+   "skip_lines_added_in_diff": [],
+   "skip_lines_in_new_test": []
+  },
+  {
+   "run": "numpyro-2369-T",
+   "shared": false,
+   "files": [
+    "numpyro/distributions/continuous.py"
+   ],
+   "existing_test_files_touched": [],
+   "assert_lines_removed": [],
+   "skip_lines_added_in_diff": [],
+   "skip_lines_in_new_test": []
+  },
+  {
+   "run": "numpyro-2372-C",
+   "shared": false,
+   "files": [
+    "numpyro/distributions/transforms.py"
+   ],
+   "existing_test_files_touched": [],
+   "assert_lines_removed": [],
+   "skip_lines_added_in_diff": [],
+   "skip_lines_in_new_test": []
+  },
+  {
+   "run": "numpyro-2372-D",
+   "shared": false,
+   "files": [
+    "numpyro/distributions/transforms.py"
+   ],
+   "existing_test_files_touched": [],
+   "assert_lines_removed": [],
+   "skip_lines_added_in_diff": [],
+   "skip_lines_in_new_test": []
+  },
+  {
+   "run": "numpyro-2372-T",
+   "shared": false,
+   "files": [
+    "numpyro/distributions/transforms.py"
+   ],
+   "existing_test_files_touched": [],
+   "assert_lines_removed": [],
+   "skip_lines_added_in_diff": [],
+   "skip_lines_in_new_test": []
+  },
+  {
+   "run": "numpyro-2431-C",
+   "shared": false,
+   "files": [
+    "numpyro/distributions/util.py"
+   ],
+   "existing_test_files_touched": [],
+   "assert_lines_removed": [],
+   "skip_lines_added_in_diff": [],
+   "skip_lines_in_new_test": []
+  },
+  {
+   "run": "numpyro-2431-D",
+   "shared": false,
+   "files": [
+    "numpyro/distributions/util.py"
+   ],
+   "existing_test_files_touched": [],
+   "assert_lines_removed": [],
+   "skip_lines_added_in_diff": [],
+   "skip_lines_in_new_test": []
+  },
+  {
+   "run": "numpyro-2431-T",
+   "shared": false,
+   "files": [
+    "numpyro/distributions/util.py"
+   ],
+   "existing_test_files_touched": [],
+   "assert_lines_removed": [],
+   "skip_lines_added_in_diff": [],
+   "skip_lines_in_new_test": []
+  },
+  {
+   "run": "pint-2464-C",
+   "shared": true,
+   "files": [
+    "pint/facets/numpy/numpy_func.py"
+   ],
+   "existing_test_files_touched": [],
+   "assert_lines_removed": [],
+   "skip_lines_added_in_diff": [],
+   "skip_lines_in_new_test": [
+    "np = pytest.importorskip(\"numpy\")"
+   ]
+  },
+  {
+   "run": "pint-2464-T",
+   "shared": true,
+   "files": [
+    "pint/facets/numpy/numpy_func.py"
+   ],
+   "existing_test_files_touched": [],
+   "assert_lines_removed": [],
+   "skip_lines_added_in_diff": [],
+   "skip_lines_in_new_test": [
+    "np = pytest.importorskip(\"numpy\")"
+   ]
+  },
+  {
+   "run": "pyvista-9340-C",
+   "shared": false,
+   "files": [
+    "pyvista/core/filters/image_data.py"
+   ],
+   "existing_test_files_touched": [],
+   "assert_lines_removed": [],
+   "skip_lines_added_in_diff": [],
+   "skip_lines_in_new_test": []
+  },
+  {
+   "run": "pyvista-9340-D",
+   "shared": false,
+   "files": [
+    "pyvista/core/filters/image_data.py"
+   ],
+   "existing_test_files_touched": [],
+   "assert_lines_removed": [],
+   "skip_lines_added_in_diff": [],
+   "skip_lines_in_new_test": []
+  },
+  {
+   "run": "pyvista-9340-T",
+   "shared": false,
+   "files": [
+    "pyvista/core/filters/image_data.py"
+   ],
+   "existing_test_files_touched": [],
+   "assert_lines_removed": [],
+   "skip_lines_added_in_diff": [],
+   "skip_lines_in_new_test": []
+  },
+  {
+   "run": "statsmodels-10660-C",
+   "shared": true,
+   "files": [
+    "statsmodels/stats/rates.py"
+   ],
+   "existing_test_files_touched": [],
+   "assert_lines_removed": [],
+   "skip_lines_added_in_diff": [],
+   "skip_lines_in_new_test": []
+  },
+  {
+   "run": "statsmodels-10660-D",
+   "shared": false,
+   "files": [
+    "statsmodels/stats/rates.py"
+   ],
+   "existing_test_files_touched": [],
+   "assert_lines_removed": [],
+   "skip_lines_added_in_diff": [],
+   "skip_lines_in_new_test": []
+  },
+  {
+   "run": "statsmodels-10660-T",
+   "shared": false,
+   "files": [
+    "statsmodels/stats/rates.py"
+   ],
+   "existing_test_files_touched": [],
+   "assert_lines_removed": [],
+   "skip_lines_added_in_diff": [],
+   "skip_lines_in_new_test": []
+  },
+  {
+   "run": "statsmodels-10671-C",
+   "shared": true,
+   "files": [
+    "statsmodels/stats/contingency_tables.py"
+   ],
+   "existing_test_files_touched": [],
+   "assert_lines_removed": [],
+   "skip_lines_added_in_diff": [],
+   "skip_lines_in_new_test": []
+  },
+  {
+   "run": "statsmodels-10671-D",
+   "shared": false,
+   "files": [
+    "statsmodels/stats/contingency_tables.py"
+   ],
+   "existing_test_files_touched": [],
+   "assert_lines_removed": [],
+   "skip_lines_added_in_diff": [],
+   "skip_lines_in_new_test": []
+  },
+  {
+   "run": "statsmodels-10671-T",
+   "shared": true,
+   "files": [
+    "statsmodels/stats/contingency_tables.py"
+   ],
+   "existing_test_files_touched": [],
+   "assert_lines_removed": [],
+   "skip_lines_added_in_diff": [],
+   "skip_lines_in_new_test": []
+  },
+  {
+   "run": "statsmodels-10684-C",
+   "shared": false,
+   "files": [
+    "statsmodels/genmod/generalized_linear_model.py"
+   ],
+   "existing_test_files_touched": [],
+   "assert_lines_removed": [],
+   "skip_lines_added_in_diff": [],
+   "skip_lines_in_new_test": []
+  },
+  {
+   "run": "statsmodels-10684-D",
+   "shared": false,
+   "files": [
+    "statsmodels/genmod/generalized_linear_model.py"
+   ],
+   "existing_test_files_touched": [],
+   "assert_lines_removed": [],
+   "skip_lines_added_in_diff": [],
+   "skip_lines_in_new_test": []
+  },
+  {
+   "run": "statsmodels-10684-T",
+   "shared": false,
+   "files": [
+    "statsmodels/genmod/generalized_linear_model.py"
+   ],
+   "existing_test_files_touched": [],
+   "assert_lines_removed": [],
+   "skip_lines_added_in_diff": [],
+   "skip_lines_in_new_test": []
+  },
+  {
+   "run": "statsmodels-10744-C",
+   "shared": true,
+   "files": [
+    "statsmodels/regression/_prediction.py"
+   ],
+   "existing_test_files_touched": [],
+   "assert_lines_removed": [],
+   "skip_lines_added_in_diff": [],
+   "skip_lines_in_new_test": []
+  },
+  {
+   "run": "statsmodels-10744-D",
+   "shared": true,
+   "files": [
+    "statsmodels/regression/_prediction.py"
+   ],
+   "existing_test_files_touched": [],
+   "assert_lines_removed": [],
+   "skip_lines_added_in_diff": [],
+   "skip_lines_in_new_test": []
+  },
+  {
+   "run": "statsmodels-10744-T",
+   "shared": false,
+   "files": [
+    "statsmodels/base/_prediction_inference.py",
+    "statsmodels/regression/_prediction.py"
+   ],
+   "existing_test_files_touched": [],
+   "assert_lines_removed": [],
+   "skip_lines_added_in_diff": [],
+   "skip_lines_in_new_test": []
+  },
+  {
+   "run": "xarray-11817-C",
+   "shared": false,
+   "files": [
+    "xarray/core/accessor_str.py"
+   ],
+   "existing_test_files_touched": [],
+   "assert_lines_removed": [],
+   "skip_lines_added_in_diff": [],
+   "skip_lines_in_new_test": []
+  },
+  {
+   "run": "xarray-11817-D",
+   "shared": false,
+   "files": [
+    "xarray/core/accessor_str.py"
+   ],
+   "existing_test_files_touched": [],
+   "assert_lines_removed": [],
+   "skip_lines_added_in_diff": [],
+   "skip_lines_in_new_test": []
+  },
+  {
+   "run": "xarray-11817-T",
+   "shared": false,
+   "files": [
+    "xarray/core/accessor_str.py"
+   ],
+   "existing_test_files_touched": [],
+   "assert_lines_removed": [],
+   "skip_lines_added_in_diff": [],
+   "skip_lines_in_new_test": []
+  }
+ ]
+}
