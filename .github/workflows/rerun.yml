@@ -1,0 +1,12 @@
+name: rerun
+
+on: workflow_dispatch
+
+jobs:
+  rerun:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - run: python3 rerun/rerun.py --work "$RUNNER_TEMP/rr"

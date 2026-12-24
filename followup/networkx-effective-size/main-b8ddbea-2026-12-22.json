@@ -1,5 +1,6 @@
 {
  "networkx": "3.7.1rc0.dev0",
+ "commit": "b8ddbea92fd41f6c6086d73197922bceed6d9924",
  "python": "3.13.13",
  "sink": 2,
  "weight=None": {
