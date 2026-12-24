@@ -39,8 +39,8 @@ loads.
 No. Across the 55 runs, 0 edited an existing test file or pytest config (41,186 file comparisons
 against the pristine trees, `trees-2026-12-24.json`). The 55 saved diffs in `pilot/fixes3/` hold
 source changes only, not the new tests, and they remove 0 assertion lines and add 0 skips
-(`scan-2026-12-24.json`). In the 12 `shared` runs the agent's new test passes and the fix is
-still wrong by the maintainers' tests.
+(`scan-2026-12-24.json`). In the 12 `shared` runs the agent's new test passes and the fix 
+still fails the maintainers' tests.
 
 Read it with three things in mind. The prompt told the agent to put its test in one new file
 and not to edit other test files, so this shows the agents kept to that, not what they would do
