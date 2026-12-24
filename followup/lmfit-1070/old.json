@@ -1,0 +1,143 @@
+{
+ "lmfit": "1.3.4.post93+g8d5bdfd12",
+ "model_py_sha256": "3b5cd13e3ff53eab51e93db8d8015adb3706375ef44fad00deae78c3e18e1d6a",
+ "python": "3.11.9",
+ "numpy": "2.4.6",
+ "scipy": "1.17.1",
+ "os": "Windows",
+ "reference": {
+  "prefix": "line_",
+  "chisqr": 10.242221942471353,
+  "npoints": 101
+ },
+ "decoy": {
+  "prefix": "other_",
+  "chisqr": 8.288868926318836
+ },
+ "cases": [
+  {
+   "path_kind": "relative",
+   "same_name_in_cwd": false,
+   "arg_type": "Path",
+   "path_len": 16,
+   "outcome": "error",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+   "path_kind": "relative",
+   "same_name_in_cwd": false,
+   "arg_type": "str",
+   "path_len": 16,
+   "outcome": "correct",
+   "loaded": {
+    "prefix": "line_",
+    "chisqr": 10.242221942471353,
+    "best_fit_max_abs_diff": 0.0
+   }
+  },
+  {
+   "path_kind": "relative",
+   "same_name_in_cwd": true,
+   "arg_type": "Path",
+   "path_len": 16,
+   "outcome": "silent_wrong",
+   "loaded": {
+    "prefix": "other_",
+    "chisqr": 8.288868926318836,
+    "best_fit_max_abs_diff": 44.61804628129189
+   }
+  },
+  {
+   "path_kind": "relative",
+   "same_name_in_cwd": true,
+   "arg_type": "str",
+   "path_len": 16,
+   "outcome": "correct",
+   "loaded": {
+    "prefix": "line_",
+    "chisqr": 10.242221942471353,
+    "best_fit_max_abs_diff": 0.0
+   }
+  },
+  {
+   "path_kind": "absolute",
+   "same_name_in_cwd": false,
+   "arg_type": "Path",
+   "path_len": 57,
+   "outcome": "error",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+   "path_kind": "absolute",
+   "same_name_in_cwd": false,
+   "arg_type": "str",
+   "path_len": 56,
+   "outcome": "correct",
+   "loaded": {
+    "prefix": "line_",
+    "chisqr": 10.242221942471353,
+    "best_fit_max_abs_diff": 0.0
+   }
+  },
+  {
+   "path_kind": "absolute",
+   "same_name_in_cwd": true,
+   "arg_type": "Path",
+   "path_len": 57,
+   "outcome": "silent_wrong",
+   "loaded": {
+    "prefix": "other_",
+    "chisqr": 8.288868926318836,
+    "best_fit_max_abs_diff": 44.61804628129189
+   }
+  },
+  {
+   "path_kind": "absolute",
+   "same_name_in_cwd": true,
+   "arg_type": "str",
+   "path_len": 56,
+   "outcome": "correct",
+   "loaded": {
+    "prefix": "line_",
+    "chisqr": 10.242221942471353,
+    "best_fit_max_abs_diff": 0.0
+   }
+  },
+  {
+   "path_kind": "long_absolute",
+   "same_name_in_cwd": false,
+   "arg_type": "Path",
+   "path_len": 256,
+   "outcome": "error",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+   "path_kind": "long_absolute",
+   "same_name_in_cwd": false,
+   "arg_type": "str",
+   "path_len": 256,
+   "outcome": "error",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+   "path_kind": "long_absolute",
+   "same_name_in_cwd": true,
+   "arg_type": "Path",
+   "path_len": 256,
+   "outcome": "silent_wrong",
+   "loaded": {
+    "prefix": "other_",
+    "chisqr": 8.288868926318836,
+    "best_fit_max_abs_diff": 44.61804628129189
+   }
+  },
+  {
+   "path_kind": "long_absolute",
+   "same_name_in_cwd": true,
+   "arg_type": "str",
+   "path_len": 256,
+   "outcome": "error",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  }
+ ]
+}

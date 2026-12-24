@@ -44,7 +44,8 @@ Each case's reference tests from the fix PR fail on the buggy tree and pass on t
 | 3 (`PROTOCOL3.md`, `RESULTS3.md`) | 19 cases, same task, three conditions: no instruction files, the repository's own, and three testing rules taken from statsmodels. Protocol committed before the first run; the 9 runs of round 2 repeated | **In 12 of 55 runs the agent's fix fails the maintainers' tests and the agent's own test passes on it.** On reading (author with an AI agent, no independent reader): 5 leave wrong results, 3 fix less than the maintainers did, 4 are defensible choices that the reference tests rule out. 7 of the 9 repeated runs gave the same verdicts. Differences between conditions are within that noise. |
 
 Round 2 also turned up a directed-graph case where `networkx.effective_size(G, nodes=...)` still
-returns `nan` on networkx main of 2026-11-14 (details at the end of `RESULTS2.md`).
+returns `nan` on networkx main of 2026-11-14 (details at the end of `RESULTS2.md`). It was still
+there on main of 2026-12-22 (`followup/`).
 
 The verdicts are mechanical; no model gives a verdict:
 
