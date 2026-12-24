@@ -1,0 +1,16 @@
+name: container
+
+on: workflow_dispatch
+
+jobs:
+  offline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: sh container/run.sh "$RUNNER_TEMP/out"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: container-out
+          path: ${{ runner.temp }}/out
