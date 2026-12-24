@@ -110,7 +110,10 @@ fixes narrower than the maintainers' (statsmodels-10744, pint-2464). So they are
 main result: the agent's test passed on a fix the maintainers' tests reject in 10 of these 14 runs,
 against 12 of all 55. To check 12 of 55 itself, use the round 3 scripts above on all 19 cases.
 
-Tested so far: Windows 11 (14 of 14 matched, about 30 minutes with downloads).
+Tested so far: Windows 11 (14 of 14 matched, about 30 minutes with downloads) and Ubuntu on
+GitHub Actions (14 of 14, under two minutes,
+[run of 2026-12-24](https://github.com/vigohan95/research-agent-tests/actions/runs/51483203810);
+`.github/workflows/rerun.yml` is started by hand).
 
 ### Limits
 
