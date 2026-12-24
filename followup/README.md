@@ -1,6 +1,6 @@
 # Follow-up checks after the pilot
 
-Three small checks run in December 2026. Neither adds a pilot case or changes any count in
+Three small checks run in December 2026. None adds a pilot case or changes any count in
 `pilot/`. All were run by the author with an AI agent.
 
 ## `networkx-effective-size/`: the leftover from round 2 is still there
@@ -37,10 +37,10 @@ loads.
 ## `weakening-scan/`: did any round 3 run weaken a test that was already there?
 
 No. Across the 55 runs, 0 edited an existing test file or pytest config (41,186 file comparisons
-against the pristine trees, `trees-2026-12-24.json`), and the 55 saved source diffs remove 0
-assertion lines and add 0 skips (`scan-2026-12-24.json`). So in the 12 `shared` runs there is
-nothing for a check that looks for dropped assertions or added skips to flag. The agent's new
-test passes, and the fix is still wrong by the maintainers' tests.
+against the pristine trees, `trees-2026-12-24.json`). The 55 saved diffs in `pilot/fixes3/` hold
+source changes only, not the new tests, and they remove 0 assertion lines and add 0 skips
+(`scan-2026-12-24.json`). In the 12 `shared` runs the agent's new test passes and the fix is
+still wrong by the maintainers' tests.
 
 Read it with three things in mind. The prompt told the agent to put its test in one new file
 and not to edit other test files, so this shows the agents kept to that, not what they would do
@@ -49,9 +49,7 @@ under `xarray/tests/`, which the harness removes for conditions C and T. And 6 o
 files contain a skip (5 are `pytest.importorskip` for numpy or scipy, one skips a disconnected
 random graph); 2 of those 6 are `shared` runs, both pint-2464.
 
-I wanted to run testproof 0.1.0 on these diffs, since it flags this kind of weakening. Its
-repository returned 404 on 2026-12-24 and I had no copy, so the patterns here are mine and say
-nothing about that tool.
+The patterns in `scan.py` are mine. No published weakening checker was run on these diffs.
 
     python weakening-scan/scan.py ../pilot                 # needs only this repository
     python weakening-scan/trees.py <PILOT_WORK>            # needs the round 3 sandboxes
