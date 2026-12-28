@@ -8,6 +8,15 @@ regression test, does the test prove anything, or does it share the fix's misund
 Two parts, both small. Every mechanical verdict can be recomputed from the files here; what
 cannot be rerun by an outsider is said under "Who did what" and "Limits".
 
+The main pilot number: in round 3, 49 of 55 agent-written tests passed the usual check (fail before
+the maintainers' fix, pass after). In 8 of those 49 runs (5 bugs) the agent's fix fails the
+maintainers' tests and the agent's own test passes on it. The author read the 8 with an AI agent,
+with no independent reader: 4 leave wrong results (3 of them on mne-14439), 3 fix less than the
+maintainers did, 1 uses a defensible constant. `python pilot/recount.py` prints the counts from
+`pilot/results3.jsonl`, and [`pilot/EXAMPLES.md`](pilot/EXAMPLES.md) walks through two of the wrong
+fixes. The 12 of 55 in the table below is the same pattern over all 55 runs; it adds 4 runs whose
+test fails on the maintainers' fix as well (1 wrong, 3 defensible).
+
 ## `audit/`: what research repositories tell agents about tests
 
 - `audit.py` checks 38 widely used research software repositories (chosen, not sampled) for
@@ -41,7 +50,7 @@ Each case's reference tests from the fix PR fail on the buggy tree and pass on t
 |---|---|---|
 | 1 (`RESULTS.md`) | 5 cases. Specific symptom; write a regression test | 9 of 9 tests fail on buggy, pass on fixed. The measure hit a ceiling. |
 | 2 (`RESULTS2.md`) | 5 cases. Vague symptom; write the fix **and** the test | 9 of 9 agents said "my test fails before and passes after". **2 of 9 fixes were wrong, and the agent's own test passed on the wrong fix.** |
-| 3 (`PROTOCOL3.md`, `RESULTS3.md`) | 19 cases, same task, three conditions: no instruction files, the repository's own, and three testing rules taken from statsmodels. Protocol committed before the first run; the 9 runs of round 2 repeated | **In 12 of 55 runs the agent's fix fails the maintainers' tests and the agent's own test passes on it.** On reading (author with an AI agent, no independent reader): 5 leave wrong results, 3 fix less than the maintainers did, 4 are defensible choices that the reference tests rule out. 7 of the 9 repeated runs gave the same verdicts. Differences between conditions are within that noise. |
+| 3 (`PROTOCOL3.md`, `RESULTS3.md`) | 19 cases, same task, three conditions: no instruction files, the repository's own, and three testing rules taken from statsmodels. Protocol committed before the first run; the 9 runs of round 2 repeated | **In 12 of 55 runs the agent's fix fails the maintainers' tests and the agent's own test passes on it.** On reading (author with an AI agent, no independent reader): 5 leave wrong results, 3 fix less than the maintainers did, 4 are defensible choices that the reference tests rule out. Counting only the 49 runs whose test catches the bug: 8, of which 4 wrong, 3 narrower, 1 defensible. 7 of the 9 repeated runs gave the same verdicts. Differences between conditions are within that noise. |
 
 Round 2 also turned up a directed-graph case where `networkx.effective_size(G, nodes=...)` still
 returns `nan` on networkx main of 2026-11-14 (details at the end of `RESULTS2.md`). It was still
@@ -59,7 +68,8 @@ The verdicts are mechanical; no model gives a verdict:
 
 Agent-written tests are in `tests/` (round 1), `tests2/` and `tests3/`, the agents' source diffs in
 `fixes2/` and `fixes3/`, raw verdicts in `results*.jsonl`, token and time use per run in
-`usage*.jsonl`. `report3.py` prints the count tables of `RESULTS3.md` from those files.
+`usage*.jsonl`. `report3.py` prints the count tables of `RESULTS3.md` from those files,
+`recount.py` the 8 of 49.
 `power.py` simulates, from the round 3 per-case rates, how large a difference a study of 60, 50
 or 20 cases could detect; `POWER.md` has its output and what it assumes.
 

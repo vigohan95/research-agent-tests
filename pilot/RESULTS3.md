@@ -35,6 +35,35 @@ every departure from the protocol and every limit.
 3. **Any sign that instructions change the rate?** A weak one, in the expected direction, resting
    on two cases. Not an effect. Details under "Conditions" below.
 
+## Only the tests that catch the bug: 8 of 49 (added 2026-12-28)
+
+The 12 of 55 above counts every run. The proposal uses a narrower count: of the 49 runs whose
+test catches the bug (fails on the buggy tree, passes on the maintainers' fix), how often does
+the agent's fix still fail the maintainers' tests while the agent's own test passes on it? A
+test that is `broken` already fails the usual check, so those 6 runs are left out. The question
+is what the usual check misses.
+
+| Run | Maintainers' tests on the agent's fix | Hand reading (below) |
+|---|---|---|
+| mne-14439-C | 8 of 80 fail | wrong results |
+| mne-14439-D | 8 of 80 fail | wrong results |
+| mne-14439-T | 8 of 80 fail | wrong results |
+| statsmodels-10660-C | 3 of 1342 fail | wrong results |
+| pint-2464-T | 1 of 63 fails | narrower than the maintainers' fix |
+| statsmodels-10744-C | 3 of 13 fail | narrower than the maintainers' fix |
+| statsmodels-10744-D | 3 of 13 fail | narrower than the maintainers' fix |
+| ESMValCore-3192-T | 1 of 53 fails | defensible choice |
+
+8 runs, 5 cases, 4 projects; C 3, D 2, T 3. On reading, 4 wrong, 3 narrower, 1 defensible.
+The other 4 of the 12 are the runs whose test is also `broken` (pint-2464-C wrong,
+ESMValCore-3192-C and statsmodels-10671-C and -T defensible). 49 covers 18 of the 19 cases:
+all three statsmodels-10671 tests are `broken`.
+
+Two things this count is not. The "8 of 55 at most" in answer 1 above is a different 8 (wrong
+plus narrower over all 55 runs). And the 8 here are 8 runs, not 8 independent samples:
+mne-14439 is 3 of them. `python recount.py` prints both counts from `results3.jsonl`, and
+`EXAMPLES.md` walks through mne-14439-C and statsmodels-10660-C.
+
 ## All runs
 
 Tokens, tool calls and seconds are from `usage3.jsonl`. The agent's test passed on the agent's own
@@ -344,4 +373,5 @@ prompts sent were compared with the planned prompts afterwards and are identical
 
 `cases.json` (19 cases), `runs3.json` (55 planned runs), `guidance_T.md`, `mk3.py` and
 `mkprompts3.py` (sandboxes and prompts), `grade3.py`, `report3.py` (the count tables above),
-`results3.jsonl`, `usage3.jsonl`, `tests3/` (55 agent tests), `fixes3/` (55 agent diffs).
+`results3.jsonl`, `usage3.jsonl`, `tests3/` (55 agent tests), `fixes3/` (55 agent diffs),
+`recount.py` (8 of 49 and 12 of 55), `EXAMPLES.md` (two of the wrong fixes).
