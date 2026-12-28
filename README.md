@@ -5,6 +5,22 @@
 Evidence for one question: when a coding agent fixes a bug in research software and also writes the
 regression test, does the test prove anything, or does it share the fix's misunderstanding?
 
+One case, mne-python #14439: `raw.crop(tmin, reset_first_samp=True)` leaves annotations out of
+step with the data. In all three round 3 runs the agent kept the code that moves `_first_samps`
+and added a shift of the annotation onsets
+([`pilot/fixes3/mne-14439-C.diff`](pilot/fixes3/mne-14439-C.diff)). Its test builds a `RawArray`
+in memory and crops once; for that, events land on the right samples, so the test is green. The
+maintainers' fix leaves `_first_samps` alone because it indexes the file. Their test reads a
+`.fif` file back, crops twice and crops a concatenation: 8 of 8 parametrisations fail on the
+agent's fix (without preload, events at samples 100 and 300 instead of 300 and 500).
+
+    python pilot/recount.py      # no setup; among its lines:
+    #   mne-14439-C          wrong      maintainers' tests: 8 failed, 72 passed in 10.15s
+    python rerun/rerun.py mne-14439      # regrades from fresh clones; needs git, uv, network
+
+More in [`pilot/EXAMPLES.md`](pilot/EXAMPLES.md). What the full study could cost in model
+usage, recomputed from the pilot's token counts: [`pilot/COST.md`](pilot/COST.md).
+
 Two parts, both small. Every mechanical verdict can be recomputed from the files here; what
 cannot be rerun by an outsider is said under "Who did what" and "Limits".
 
@@ -69,7 +85,7 @@ The verdicts are mechanical; no model gives a verdict:
 Agent-written tests are in `tests/` (round 1), `tests2/` and `tests3/`, the agents' source diffs in
 `fixes2/` and `fixes3/`, raw verdicts in `results*.jsonl`, token and time use per run in
 `usage*.jsonl`. `report3.py` prints the count tables of `RESULTS3.md` from those files,
-`recount.py` the 8 of 49.
+`recount.py` the 8 of 49, `cost.py` what 1,440 runs could cost (`COST.md`).
 `power.py` simulates, from the round 3 per-case rates, how large a difference a study of 60, 50
 or 20 cases could detect; `POWER.md` has its output and what it assumes.
 
@@ -152,7 +168,7 @@ in `RESULTS3.md`). Two of nine identical repeats changed a verdict, so differenc
 conditions are noise until there are repeats. The reading in round 3 was done by the author with
 an AI agent, not by a maintainer of any of the projects and not by a second reader. Token counts
 in `usage*.jsonl` are one total per run as the harness reported it, with no input/output split,
-so they are not a metered cost. These are pilot numbers for a larger study design, not results.
+so they are not a metered cost; `pilot/COST.md` says how they were read. These are pilot numbers for a larger study design, not results.
 
 ## License
 
