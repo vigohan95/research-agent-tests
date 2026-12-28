@@ -2,10 +2,10 @@
 
 What `tokens` is: the total the harness printed for each sub-agent, one number per run
 (RESULTS3.md, "Cost"). The harness does not say how it adds it up, and the repository has no
-per-call log. The numbers behave like the size of the context at the last model call, not like
-a sum over calls: across the 55 runs tokens = about 65.6k + 1.1k per tool call (r = 0.90), so
+per-call log, so what the counter measures is not established. The numbers fit the size of the
+context at the last model call better than a sum over calls: across the 55 runs tokens = about 65.6k + 1.1k per tool call (r = 0.90), so
 a run with 31 tool calls ends near 100k. A sum over calls would grow with the square of the
-number of calls. This script takes that reading; if it is wrong, the costs below are wrong.
+number of calls. This script assumes that reading; if it is wrong, the costs are wrong. Needs Python 3.10+.
 
 Model of one run: n = tool_uses + 1 model calls. The context starts at `start` tokens (default:
 the intercept of the fit above) and grows linearly to `tokens`. Every call sends the whole
@@ -74,7 +74,7 @@ def main():
           f"mean {statistics.mean(tools):.1f} tool calls")
     print(f"fit: tokens = {fit.intercept / 1e3:.1f}k + {fit.slope / 1e3:.2f}k x tool calls, "
           f"r = {statistics.correlation(tools, tok):.2f}; start = {start / 1e3:.1f}k")
-    print(f"per run, billed: {m[0] / 1e3:.0f}k input without cache; with cache {m[1] / 1e3:.0f}k written "
+    print(f"per run, estimated: {m[0] / 1e3:.0f}k input without cache; with cache {m[1] / 1e3:.0f}k written "
           f"+ {m[2] / 1e3:.0f}k read; {m[3] / 1e3:.1f}k output")
     flag = lambda x: f"{x:,.0f}" + (" (over cap)" if x > a.cap else "")
     each = []

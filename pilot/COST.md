@@ -1,7 +1,7 @@
 # What 1,440 runs could cost
 
-`python pilot/cost.py` prints the table below from `usage3.jsonl` (55 round 3 runs). Prices
-are its arguments; the defaults were read on 2026-12-27 from
+`python pilot/cost.py` (Python 3.10+, standard library only) prints the table below from
+`usage3.jsonl` (55 round 3 runs). Prices are its arguments; the defaults were read on 2026-12-27 from
 [Anthropic's pricing page](https://platform.claude.com/docs/en/about-claude/pricing) (Claude
 Opus 5.5: $4 input, $5 5-minute cache write, $0.20 cache hit, $20 output per million tokens) and
 [OpenAI's](https://developers.openai.com/api/docs/pricing) (gpt-6.3-astra, standard tier: $8
@@ -10,15 +10,17 @@ the proposal names the two agents in month 1.
 
 ## What the token count is
 
-One number per run, the total the harness printed for each sub-agent (`RESULTS3.md`, "Cost").
-The harness does not document how it adds it up and there is no per-call log, so this is a
-reading, not a fact: the counts behave like the context size at the last model call. Over the
-55 runs, tokens = 65.6k + 1.10k per tool call (r = 0.90); a sum over calls would grow with the
-square of the number of calls. A run with 11 tool calls makes about 12 model calls and sends
-its whole context each time, so it bills about 867k input tokens, not 78k.
+The harness printed one token total per sub-agent (`RESULTS3.md`, "Cost"). It does not
+document how that total is calculated, and there is no per-call log. Over the 55 runs, tokens =
+65.6k + 1.10k per tool call (r = 0.90). That fits the context size at the last model call (a sum
+over calls would grow with the square of the number of calls), but it does not establish what
+the counter measures.
 
-`cost.py` assumes the context grows linearly from 65.6k to the recorded total and counts all
-of the growth as output too (11.9k per run), which overstates output.
+For budgeting, `cost.py` treats the total as the final context size, assumes one model call per
+tool call plus a final one, and assumes the whole context is sent each time. Under these
+assumptions a run sends about 867k input tokens before caching, not 78k. The context is taken
+to grow linearly from 65.6k to the recorded total, and all of the growth is also counted as
+output (11.9k per run), which overstates output.
 
 ## Table
 
@@ -43,11 +45,14 @@ The proposal budgets USD 3,000 for model usage, capped, and says: "If this slips
 exceeds budget, I will cut repeats from 3 to 2 (960 runs), then cases from 60 to 50 (800
 runs)". Metering billed cost for both models is a month 1 gate.
 
-Without prompt caching the full design does not fit: about $8,000 split over two agents, and
-both cuts together still leave $4,450. With caching, which both APIs offer for an agent loop
-that resends the same prefix, 1,440 runs come to about $1,600 on this reading. So caching is
-not optional in the runner, and the month 1 metering decides whether the reading above holds.
+With runs split evenly between the two models, a run costs about $5.56 without caching and
+$1.09 with the previous context read from the cache. The cap allows $2.08 per run for 1,440
+runs, $3.125 for 960 and $3.75 for 800, before any other model spend. So the full design needs
+about 78% of the modelled cache saving, and even the smallest needs about 41%. The month 1
+metering shows which design fits. If the measured average is above $3.75, the two cuts together
+do not bring the study within budget at these prices.
 
 These numbers take the 65.6k start (the pilot harness's system prompt, tools and task) as it
 was, though a headless runner's will differ, use one agent's token counts for both models, and
-assume 60 cases cost what these 19 did. `python pilot/cost.py --start 30000` or `--out-share 0.3` shows how they move.
+assume 60 cases cost what these 19 did. `python pilot/cost.py --start 30000` or
+`--out-share 0.3` shows how they move.
